@@ -83,6 +83,28 @@ Material treasury movements may be documented with:
 
 Only completed transactions are recorded as completed.
 
+## Current Steward Funding
+
+The SUGR Community Revival Team has documented an interest-free steward funding arrangement to support first-year project operating costs, Community Treasury reserves and a disclosed SUGR treasury acquisition.
+
+The agreed ADA-denominated principal is:
+
+- **Nicholas — 2,000 ADA**
+- **IQ — 1,000 ADA**
+- **Total — 3,000 ADA**
+- **Interest — 0%**
+- **Repayment date — 2027-08-23**
+
+Part of Nicholas's principal will fund the project's domain renewal and annual X Premium allocation directly. Nicholas and IQ may also execute disclosed treasury acquisitions from their respective execution wallets because the current Community Treasury is a native-script multisig and direct DEX execution through the normal wallet interface is not being assumed.
+
+All SUGR acquired under this arrangement must be transferred to the Community Treasury, and the relevant DEX and treasury-deposit transactions will be publicly recorded.
+
+Full terms:
+
+[`STEWARD-LOAN-2026.md`](./STEWARD-LOAN-2026.md)
+
+This agreement is disclosed before execution because it involves related-party funding and steward-executed treasury activity.
+
 ## Current Treasury Activity
 
 The legacy Sugar Factory recovery payment and Factory reserve handover have been completed and confirmed on Cardano Mainnet.
