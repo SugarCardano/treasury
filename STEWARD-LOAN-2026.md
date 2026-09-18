@@ -60,16 +60,33 @@ Personal credit-card information, billing information, location, and other priva
 
 ## Operating-Cost ADA Conversion
 
-Immediately before execution, the **$160 operating-cost allocation** will be converted into an ADA-equivalent amount using a publicly recorded conversion reference.
+The **$160 operating-cost allocation** has been converted into a fixed ADA-equivalent accounting amount using a DexHunter reference recorded before Nicholas completes the remaining allocation of his loan.
 
-The reference will be captured and recorded before Nicholas executes the remaining portion of his loan.
+**Reference Date:** 2026-09-18  
+**Reference Time:** 06:10 UTC  
+**Reference Source:** DexHunter  
+**Approved Operating Costs:** $160 USD  
+**ADA Accounting Equivalent:** **799 ADA**  
+**Displayed ADA Value:** approximately **$160.20**
 
-The adopted ADA-equivalent amount will then be fixed for this agreement and will not be retrospectively changed because of later ADA price movements.
+For this agreement, **799 ADA** is adopted as the fixed accounting equivalent of the $160 operating-cost allocation. The small difference between the approved $160 allocation and DexHunter's approximately $160.20 displayed estimate is accepted for the purpose of using a whole-ADA accounting reference.
 
-**Final conversion source:** Pending  
-**Reference recorded:** Pending  
-**$160 ADA equivalent:** Pending  
-**Evidence:** Pending fresh execution-time reference
+This amount will not be retrospectively changed because of subsequent ADA price movements.
+
+**Supporting evidence:**
+
+- [`2026-09-18-operating-cost-ada-conversion.png`](./evidence/2026-09-18-operating-cost-ada-conversion.png)
+
+### Nicholas Loan Allocation
+
+| Allocation | Amount |
+|---|---:|
+| Authorized SUGR Treasury Acquisition | 1,000 ADA |
+| Domain + X Premium operating-cost allocation | 799 ADA |
+| ADA to Community Treasury | 201 ADA |
+| **Total Loan Principal** | **2,000 ADA** |
+
+Nicholas has now completed this allocation. The acquisition and treasury transfer are recorded below with their Cardano transaction IDs.
 
 ## SUGR Treasury Acquisition Execution
 
@@ -148,24 +165,49 @@ The Factory recovery reserve remains separately accounted for under the project'
 
 ## Execution Record
 
-This section will be completed after execution.
+This section records completed execution where available. IQ execution remains pending.
 
 ### Operating-Cost Conversion
 
-**Reference Source:** Pending  
-**Reference Recorded:** Pending  
-**$160 ADA Equivalent:** Pending
+**Reference Source:** DexHunter  
+**Reference Date:** 2026-09-18  
+**Reference Time:** **06:10 UTC**  
+**$160 ADA Equivalent:** **799 ADA**  
+**Displayed ADA Value:** approximately **$160.20**  
+**Evidence:** [`2026-09-18-operating-cost-ada-conversion.png`](./evidence/2026-09-18-operating-cost-ada-conversion.png)
 
-### Nicholas
+### Nicholas — Executed
 
 **Loan Principal:** 2,000 ADA  
-**ADA Used for Treasury Acquisition:** Pending  
-**SUGR Acquired:** Pending  
-**DEX TXID(s):** Pending  
-**SUGR Sent to Treasury:** Pending  
-**Operating-Cost ADA Equivalent:** Pending  
-**Remaining ADA Sent to Treasury:** Pending  
-**Treasury TXID(s):** Pending
+**ADA Used for Treasury Acquisition:** **1,000 ADA**  
+**SUGR Acquired:** **7,335,817 SUGR**  
+**Operating-Cost ADA Equivalent:** **799 ADA**  
+**ADA Sent to Community Treasury:** **201 ADA**  
+**SUGR Sent to Community Treasury:** **7,335,817 SUGR**
+
+**DexHunter Order TXID:**  
+`5e36c36609cfd3e2715165c2b9c46a71607a936d34c5506516e1856cf6b20195`
+
+**Minswap Execution:** **122 ADA → 906,320 SUGR**  
+**Minswap Execution TXID:**  
+`35a48a85a81c87da97b504e364c19432561679b8d99a97e9a1eec1642397194c`
+
+**Splash Execution:** **878 ADA → 6,429,497 SUGR**  
+**Splash Execution TXID:**  
+`c78c80d4af627eb3313e791864bdf9b6fdc38a04893b7bc60b2e71cd80da6fb3`
+
+**Treasury Deposit:** **7,335,817 SUGR + 201 ADA**  
+**Treasury Deposit TXID:**  
+`2adea2d5a08fd3c4954fe025827f19330d8897076ba4809fae0173267d393de8`
+
+**Treasury Deposit Timestamp:** **2026-09-18 07:16:57 UTC**  
+**Treasury Deposit Block:** **13955855**
+
+Nicholas's principal reconciles as:
+
+`1,000 ADA acquisition + 799 ADA operating costs + 201 ADA treasury reserve = 2,000 ADA`
+
+DEX and Cardano network execution fees were paid separately by Nicholas and do not change the fixed 2,000 ADA loan principal.
 
 ### IQ
 
@@ -221,6 +263,6 @@ The Cardano blockchain provides the authoritative record of asset movements. Thi
 
 ## Status
 
-**AGREED / PENDING EXECUTION**
+**PARTIALLY EXECUTED — NICHOLAS COMPLETED / IQ PENDING**
 
-This document will be updated with the final conversion reference, actual execution amounts, and Cardano transaction IDs after completion.
+Nicholas completed his 2,000 ADA allocation on 2026-09-18. IQ's 1,000 ADA execution remains pending. The agreement will be updated again when the full 3,000 ADA steward-loan arrangement is completed.

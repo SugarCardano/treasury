@@ -103,6 +103,12 @@ Full terms:
 
 [`STEWARD-LOAN-2026.md`](./STEWARD-LOAN-2026.md)
 
+Nicholas execution record:
+
+[`transactions/2026-09-18-nicholas-steward-loan-execution.md`](./transactions/2026-09-18-nicholas-steward-loan-execution.md)
+
+**Execution status:** Nicholas completed / IQ pending.
+
 This agreement is disclosed before execution because it involves related-party funding and steward-executed treasury activity.
 
 ## Current Treasury Activity
