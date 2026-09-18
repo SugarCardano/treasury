@@ -57,6 +57,9 @@ Confirmed on Cardano Mainnet.
 - [`2026-09-10-11-internal-sugr-purchase.md`](./2026-09-10-11-internal-sugr-purchase.md) — related-party purchase of 9,900,000 treasury-held SUGR by Nicholas and IQ for a combined 300 USDM.
 - [`2026-09-11-factory-recovery-payment.md`](./2026-09-11-factory-recovery-payment.md) — 300 USDM payment to OrcaLabs for legacy SUGR Factory recovery and reserve handover, including the supporting 5 ADA operational treasury contribution.
 - [`2026-09-11-factory-reserve-handover.md`](./2026-09-11-factory-reserve-handover.md) — recovery and handover of 46,643,937 SUGR from the retired legacy Factory to the 2-of-3 Community Treasury for legacy-holder recovery.
+- [`2026-09-18-steward-loan-execution.md`](./2026-09-18-steward-loan-execution.md) — completed 3,000 ADA steward-loan allocation, including the 2,000 ADA acquisition of 14,655,659 SUGR, operating-cost allocation and ADA treasury reserve.
+- [`2026-09-18-nicholas-steward-loan-execution.md`](./2026-09-18-nicholas-steward-loan-execution.md) — Nicholas individual execution record.
+- [`2026-09-18-iq-steward-loan-execution.md`](./2026-09-18-iq-steward-loan-execution.md) — IQ individual execution record.
 
 ## Future Legacy Recovery
 

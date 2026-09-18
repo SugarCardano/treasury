@@ -6,7 +6,7 @@
 
 Record Nicholas's completed **2,000 ADA** allocation under the 2026 SUGR Steward Treasury Loan agreement.
 
-This is the execution record for Nicholas's side only. IQ's separate **1,000 ADA** loan execution remains pending.
+This record documents Nicholas's individual execution under the completed 2026 steward-loan arrangement. IQ's execution is documented separately in [`2026-09-18-iq-steward-loan-execution.md`](./2026-09-18-iq-steward-loan-execution.md), with the combined reconciliation in [`2026-09-18-steward-loan-execution.md`](./2026-09-18-steward-loan-execution.md).
 
 ## Loan Allocation
 

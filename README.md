@@ -85,31 +85,36 @@ Only completed transactions are recorded as completed.
 
 ## Current Steward Funding
 
-The SUGR Community Revival Team has documented an interest-free steward funding arrangement to support first-year project operating costs, Community Treasury reserves and a disclosed SUGR treasury acquisition.
-
-The agreed ADA-denominated principal is:
+The 2026 interest-free steward funding arrangement was **completed on 2026-09-18**.
 
 - **Nicholas — 2,000 ADA**
 - **IQ — 1,000 ADA**
-- **Total — 3,000 ADA**
+- **Total principal — 3,000 ADA**
 - **Interest — 0%**
 - **Repayment date — 2027-08-23**
 
-Part of Nicholas's principal will fund the project's domain renewal and annual X Premium allocation directly. Nicholas and IQ may also execute disclosed treasury acquisitions from their respective execution wallets because the current Community Treasury is a native-script multisig and direct DEX execution through the normal wallet interface is not being assumed.
+The completed principal allocation was:
 
-All SUGR acquired under this arrangement must be transferred to the Community Treasury, and the relevant DEX and treasury-deposit transactions will be publicly recorded.
+- **2,000 ADA** used to acquire **14,655,659 SUGR** for the Community Treasury
+- **799 ADA** fixed accounting allocation for the $160 domain renewal + annual X Premium costs
+- **201 ADA** transferred as Community Treasury ADA reserve
 
-Full terms:
+All **14,655,659 SUGR** acquired under the arrangement was transferred to the 2-of-3 Community Treasury. DEX/platform/network execution costs were borne separately by the executing stewards and do not increase the 3,000 ADA principal.
+
+Full terms and reconciliation:
 
 [`STEWARD-LOAN-2026.md`](./STEWARD-LOAN-2026.md)
 
-Nicholas execution record:
+Combined execution record:
 
-[`transactions/2026-09-18-nicholas-steward-loan-execution.md`](./transactions/2026-09-18-nicholas-steward-loan-execution.md)
+[`transactions/2026-09-18-steward-loan-execution.md`](./transactions/2026-09-18-steward-loan-execution.md)
 
-**Execution status:** Nicholas completed / IQ pending.
+Individual execution records:
 
-This agreement is disclosed before execution because it involves related-party funding and steward-executed treasury activity.
+- [`transactions/2026-09-18-nicholas-steward-loan-execution.md`](./transactions/2026-09-18-nicholas-steward-loan-execution.md)
+- [`transactions/2026-09-18-iq-steward-loan-execution.md`](./transactions/2026-09-18-iq-steward-loan-execution.md)
+
+**Execution status:** Completed / confirmed on Cardano Mainnet.
 
 ## Current Treasury Activity
 
