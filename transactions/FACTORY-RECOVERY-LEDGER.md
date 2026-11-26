@@ -24,6 +24,18 @@ This single ledger records completed legacy-holder distributions. The recovery r
 
 The exact asset observed in the settlement outputs has policy `766fce8055f39d40fcfc19721677b3deb2e7846950ae08dce757f1e7` and asset name hex `53554741522042555348` (SUGAR BUSH). See the [asset identity note](../VERIFICATION.md#november-2026-asset-identity-note) for the corrected canonical identifier and September migration evidence. The amounts above use the recovery portal's SUGR denomination.
 
+## DN return reconciliation
+
+Based on confirmed production DN-return audit records as of 26 November 2026. November returns were verified before the cut-off; the later return belongs to December.
+
+| Cycle | DN returned | Positions | SUGR distributed | Outstanding SUGR entitlement |
+|---|---:|---:|---:|---:|
+| November 2026 | 349,606 | 2 | 384,567 | 0 |
+| December 2026 (pending) | 1,001,229 | 1 | 0 | 1,101,352 |
+| **Total** | **1,350,835** | **3** | **384,567** | **1,101,352** |
+
+November DN returns: [299,606 DN](https://cardanoscan.io/transaction/266596ee726c39e60311901af298405f6930cf2f927f3214898a6a0571a3b68c) and [50,000 DN](https://cardanoscan.io/transaction/c72b4125c8b2cecf831db15313b414b9f76daac6681cdbad11949c00622039d2). December pending return: [1,001,229 DN](https://cardanoscan.io/transaction/e2fb5ecdfc53c7bbdc7619a6bdf59c3cdd5839d642460b7be5eb0673b76154f2). These links identify public blockchain transactions, not claimant identities; on-chain activity can be correlated by observers. No internal recovery IDs or explicit wallet mappings are published.
+
 ## Recovery reserve accounting
 
 | Item | SUGR |

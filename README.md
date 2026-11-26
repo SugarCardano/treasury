@@ -44,7 +44,7 @@ For verification or material transfers, always verify the full multisig address 
 
 `766fce8055f39d40fcfc19721677b3deb2e7846950ae08dce757f1e7`
 
-Always verify the Policy ID when identifying SUGR on-chain.
+On-chain asset name: SUGAR BUSH (`53554741522042555348`). Always verify both the policy ID and asset name hex when identifying SUGR on-chain.
 
 ## Treasury Asset Classification
 
@@ -126,7 +126,7 @@ The recovered reserve is **not general treasury spending money** and is accounte
 
 Completed material treasury movements, including the Factory recovery payment and reserve handover, are documented under [`transactions/`](./transactions/).
 
-Legacy-holder recovery is operational. The November 2026 batch distributed **384,567 SUGR** to two eligible positions on 2026-11-26. The current November queue is empty. See the [Factory Recovery Ledger](./transactions/FACTORY-RECOVERY-LEDGER.md) for on-chain evidence, reserve accounting and the asset identity note.
+Legacy-holder recovery is operational. The November 2026 batch distributed **384,567 SUGR** to two eligible positions on 2026-11-26. The current November queue is empty. November settlements correspond to 349,606 returned DN; a further 1,001,229 DN is assigned to December. See the [Factory Recovery Ledger](./transactions/FACTORY-RECOVERY-LEDGER.md) for on-chain evidence, reserve accounting and the asset identity note.
 
 ## Public / Private Boundary
 
