@@ -89,11 +89,17 @@ The replacement treasury became the operational SUGR Community Treasury after th
 
 **Asset Name Hex**
 
-`53554752`
+`53554741522042555348`
 
-**Asset Name**
+**On-chain Asset Name**
 
-`SUGR`
+`SUGAR BUSH`
+
+**Display Ticker:** SUGR
+
+**Decimals:** 0
+
+**Asset Fingerprint:** `asset1dh438qmp3nfse3enec9yl6g92tn4ttzkjsrmmg`
 
 ## Public / Private Boundary
 
@@ -104,3 +110,10 @@ It does not publish private keys, seed/recovery phrases, wallet backups, signer 
 ## Historical Evidence
 
 Retired treasury records are preserved under [`history/`](./history/) for audit/history only. They must not be interpreted as identifying the current official treasury.
+
+## November 2026 asset identity note
+
+The previous documentation incorrectly listed the ticker hex `53554752` as the asset name. The September 6 migration and November 26 settlement both used the canonical asset above, as shown by the supplied Koios transaction and output records. This is a documentation correction, not an asset migration. The September 11 Factory reserve handover asset identifier has not yet been independently rechecked for this update.
+
+- [September migration](https://cardanoscan.io/transaction/eed7c76d78e5d59240ff6bb715daeadc6a4a85c5c58f09f60d3ccedf716d9bd7)
+- [November settlement](transactions/FACTORY-RECOVERY-LEDGER.md)

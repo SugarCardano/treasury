@@ -101,7 +101,7 @@ The payment is documented separately in [`2026-09-11-factory-recovery-payment.md
 - Factory reserve handover TX: `ddd10f359641203032608e83b1190c345c7933df6e00d030e5218642fe386cb6`
 - Related Factory recovery payment: [`2026-09-11-factory-recovery-payment.md`](./2026-09-11-factory-recovery-payment.md)
 - Legacy Factory recovery notice: `https://sugarcardano.io/factory/`
-- Legacy-holder recovery ledger: pending
+- Legacy-holder recovery ledger: [Factory Recovery Ledger](FACTORY-RECOVERY-LEDGER.md)
 
 ## Result
 
@@ -109,7 +109,7 @@ The Factory reserve extraction and treasury handover were successfully completed
 
 The Community Treasury received **46,643,937 SUGR** designated for legacy-holder recovery.
 
-Following the handover, the treasury address holds **58,743,937 SUGR**, consisting of:
+At the time of the handover, the treasury address held **58,743,937 SUGR**, consisting of:
 
 - **12,100,000 SUGR** — pre-existing Community Treasury balance
 - **46,643,937 SUGR** — recovered Factory reserve designated for legacy-holder recovery

@@ -126,7 +126,7 @@ The recovered reserve is **not general treasury spending money** and is accounte
 
 Completed material treasury movements, including the Factory recovery payment and reserve handover, are documented under [`transactions/`](./transactions/).
 
-Legacy-holder reconciliation and the public recovery process are the next phase of the Factory recovery.
+Legacy-holder recovery is operational. The November 2026 batch distributed **384,567 SUGR** to two eligible positions on 2026-11-26. The current November queue is empty. See the [Factory Recovery Ledger](./transactions/FACTORY-RECOVERY-LEDGER.md) for on-chain evidence, reserve accounting and the asset identity note.
 
 ## Public / Private Boundary
 
@@ -150,7 +150,7 @@ Always verify the current official treasury address from this README before maki
 
 **Website:** https://www.sugarcardano.io/  
 **Discord:** https://discord.gg/m8dYN6Gx8H  
-**X:** https://x.com/Sugr_on_cardano
+**Previous X channel (suspended):** https://x.com/Sugr_on_cardano
 
 ## Security
 

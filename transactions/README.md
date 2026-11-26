@@ -61,8 +61,8 @@ Confirmed on Cardano Mainnet.
 - [`2026-09-18-nicholas-steward-loan-execution.md`](./2026-09-18-nicholas-steward-loan-execution.md) — Nicholas individual execution record.
 - [`2026-09-18-iq-steward-loan-execution.md`](./2026-09-18-iq-steward-loan-execution.md) — IQ individual execution record.
 
-## Future Legacy Recovery
+## Legacy Recovery Ledger
 
 Individual legacy-holder claims should **not** create dozens of separate treasury Markdown files.
 
-When the legacy recovery process becomes operational, claim activity should be maintained as a single public recovery ledger with only the information necessary for on-chain verification and without unnecessary personal information.
+Claim activity is maintained in the [Factory Recovery Ledger](./FACTORY-RECOVERY-LEDGER.md), with only the information necessary for on-chain verification and without unnecessary personal information.
